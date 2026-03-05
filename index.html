@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ハノイの塔 - 小学生向け</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🗼 ハノイの塔</h1>
+        <p class="subtitle">すべてのわっかを右の塔に移してね！</p>
+        
+        <div class="explanation">
+            <h2>ルール</h2>
+            <ul>
+                <li>🟢 左のわっかをドラッグして右の塔に移してください</li>
+                <li>📏 大きいわっかの上に小さいわっかしか置けません</li>
+                <li>⏱️ なるべく少ない回数で移してください</li>
+            </ul>
+        </div>
+
+        <div class="controls">
+            <label for="diskCount">わっかの数：</label>
+            <select id="diskCount">
+                <option value="1">1個</option>
+                <option value="2">2個</option>
+                <option value="3" selected>3個</option>
+                <option value="4">4個</option>
+                <option value="5">5個</option>
+            </select>
+            <button id="startBtn">ゲーム開始</button>
+            <button id="resetBtn">リセット</button>
+            <button id="hintBtn">答えを見る</button>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">移動回数：</span>
+                <span class="stat-value" id="moves">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">最小回数：</span>
+                <span class="stat-value" id="minMoves">-</span>
+            </div>
+        </div>
+
+        <div class="game-board">
+            <div class="tower" id="tower1">
+                <div class="tower-name">スタート</div>
+                <div class="tower-base"></div>
+            </div>
+            <div class="tower" id="tower2">
+                <div class="tower-name">補助</div>
+                <div class="tower-base"></div>
+            </div>
+            <div class="tower" id="tower3">
+                <div class="tower-name">ゴール</div>
+                <div class="tower-base"></div>
+            </div>
+        </div>
+
+        <div id="message" class="message"></div>
+
+        <div class="info">
+            <details>
+                <summary><strong>💡 ハノイの塔について</strong></summary>
+                <p>ハノイの塔は、とても有名なパズルゲームです。昔の中国で生まれたお話だと言われています。</p>
+                <p>このゲームは、コンピュータの専門家も勉強する大切なアルゴリズムを学べます。わっかを上手に移す方法を考えることで、頭をやわらかくすることができるんですよ！</p>
+                <p><strong>わっかの数が増えると、移す回数はどんどん増えます。</strong> でも、いつもの「移す順番」は同じなんです。そこがすごい！</p>
+            </details>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
